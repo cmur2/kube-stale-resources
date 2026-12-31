@@ -16,7 +16,7 @@ pyyaml = "6.0.5"
 requests = "~2.34.0"
 
 [tool.poetry.dev-dependencies]
-mypy = "2.4.1"
+mypy = "2.5.0"
 pylint = "~4.1.0"
 rope = "~1.16.0"
 types-PyYAML = "~6.0"
